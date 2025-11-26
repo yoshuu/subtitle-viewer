@@ -3,7 +3,7 @@ import { onBeforeUnmount } from 'vue'
 
 import HeaderBar from '@/components/HeaderBar.vue'
 import TranscriptionPane from '@/components/TranscriptionPane.vue'
-import backgroundImage from '@/assets/背景圖.png'
+import backgroundImage from '@/assets/background.png'
 import { useSocket } from '@/composables/useSocket'
 
 const params = new URLSearchParams(window.location.search)
